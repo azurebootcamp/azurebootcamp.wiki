@@ -2,7 +2,7 @@
 
 **Please note**: The repository where below changes have to done is: https://github.com/punitganshani/azurebootcamp-data. 
 
-The sample configuration is available at: https://github.com/punitganshani/azurebootcamp-data/blob/master/2016/locations/demo/data.json
+The [sample configuration](https://github.com/punitganshani/azurebootcamp-data/blob/master/2016/locations/demo/data.json) is available for [Demo](http://demo-azurebootcamp.azurewebsites.net/) website 
 
 # Getting Started
 
