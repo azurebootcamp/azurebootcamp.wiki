@@ -4,6 +4,12 @@ This repository is to store the data used for [Azure Bootcamp 2016](http://https
 
 With steps mentioned in this wiki, you can create your Azure Bootcamp website in less than 10 minutes. This requires NO development, NO HTML5 customization effort and minimal deployment on Azure.
 
+## Sample Website
+
+- [Demo Website](http://demo-azurebootcamp.azurewebsites.net/)
+- [Singapore Website](http://singapore.azurebootcamp.net/)
+
+
 ## Steps to get started
 
 - [Download the latest **Website Template** (like *template-2016-1.0.zip*)](https://github.com/punitganshani/azurebootcamp/releases)
