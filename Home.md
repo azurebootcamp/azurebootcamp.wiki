@@ -7,8 +7,10 @@ With steps mentioned in this wiki, you can create your Azure Bootcamp website in
 ## Sample Website
 
 - [Demo Website](http://demo-azurebootcamp.azurewebsites.net/)
-- [Singapore Website](http://singapore.azurebootcamp.net/)
 
+## Live Website
+
+- [Singapore](http://singapore.azurebootcamp.net/)
 
 ## Steps to get started
 
