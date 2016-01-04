@@ -1,12 +1,14 @@
 # Introduction
 
-This repository is to store the data used for [Azure Bootcamp 2016](https://github.com/punitganshani/azurebootcamp) template website designed by [Punit Ganshani](http://www.ganshani.com)
+**Please note**: The repository where below changes have to done is: https://github.com/punitganshani/azurebootcamp-data. 
+
+The sample configuration is available at: https://github.com/punitganshani/azurebootcamp-data/blob/master/2016/locations/demo/data.json
 
 # Getting Started
 
 To use this template for your location, you need to follow following steps.
 
-For example, you want to add location for city `California` in `United States` then your unique folder name through out the steps mentioned below should be like **califoria-united-states**
+For example, you want to add location for city `California` in `United States` then your unique folder name through out the steps mentioned below should be like **california-united-states**
 
 ## New Pull Request
 
@@ -57,7 +59,7 @@ After alteration, it should look like,
     },
     { 
         "Name":"California (United States)",
-        "Folder":"califoria-united-states",
+        "Folder":"california-united-states",
         "WebsiteUrl":"http://yourbootcampsite.com",
         "Show": true
     }
@@ -193,4 +195,6 @@ There are different parts of `data.json` file.
 
 ```
 
-Submit the pull request. Once pull request is accepted, your data will be visible on your configured site
+Submit the pull request to below repository. Once pull request is accepted, your data will be visible on your configured site
+
+**Please note**: The repository where below changes have to done is: https://github.com/punitganshani/azurebootcamp-data
