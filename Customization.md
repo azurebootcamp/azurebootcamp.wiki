@@ -195,6 +195,18 @@ There are different parts of `data.json` file.
 
 ```
 
+- **Campaigns**: If you want to run any campaign (like, sell T-Shirts or Call for speakers, etc), you can add a node like one mentioned below
+
+```
+"Campaigns": [
+  {
+    "Text": "T-Shirts",
+    "Link": "https://www.facebook.com/MWAPSG"
+  }
+]
+```
+
+
 Submit the pull request to below repository. Once pull request is accepted, your data will be visible on your configured site
 
 **Please note**: The repository where below changes have to done is: https://github.com/punitganshani/azurebootcamp-data
