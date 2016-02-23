@@ -22,7 +22,7 @@ http://www.ganshani.com/blog/2016/01/global-azure-bootcamp-2016-website-template
 - [Upload the template to Azure Web App](https://azure.microsoft.com/en-us/documentation/articles/web-sites-deploy/)
 - [Add location setting to Azure Web App](https://github.com/punitganshani/azurebootcamp/wiki/Azure-Web-App-Configuration)
 - [Configure your site agenda, speakers, location, sponsors, etc](https://github.com/punitganshani/azurebootcamp/wiki/Customization)
-- [Test your JSON](http://singapore.azurebootcamp.net/Home/Verify)
+- [Test your JSON](https://github.com/punitganshani/azurebootcamp/wiki/Testing-with-your-configuration)
 
 Optional:
 - [Upload Static Files, Images](https://github.com/punitganshani/azurebootcamp/wiki/Static-Files-and-Images)
