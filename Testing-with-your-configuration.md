@@ -6,6 +6,8 @@ In version 1.2, support for online testing is added. You can copy your config fi
 
 Isn't that cool?
 
+If you are using v1.2, this verification tool is also available on your website `/Home/Verify` :+1: 
+
 ## Version 1.1
 
 If you are using older version 1.1, support for testing the website has been added. By default, the configuration taken is from [Official GitHub Repo](https://github.com/punitganshani/azurebootcamp-data) so that the configuration is also used in the Mobile App.
