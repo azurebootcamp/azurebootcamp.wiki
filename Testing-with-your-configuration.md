@@ -1,6 +1,14 @@
 # Testing
 
-In version 1.1, support for testing the website has been added. By default, the configuration taken is from [Official GitHub Repo](https://github.com/punitganshani/azurebootcamp-data) so that the configuration is also used in the Mobile App.
+## Version 1.2
+
+In version 1.2, support for online testing is added. You can copy your config file at [Test JSON file Online](http://singapore.azurebootcamp.net/Home/Verify) and click 'Verify JSON'. If there are any errors, you will be notified immediately, else you will see the output of your site. 
+
+Isn't that cool?
+
+## Version 1.1
+
+If you are using older version 1.1, support for testing the website has been added. By default, the configuration taken is from [Official GitHub Repo](https://github.com/punitganshani/azurebootcamp-data) so that the configuration is also used in the Mobile App.
 
 Once the site is hosted with minimal configuration, you can add a query string parameter `proxyUrl` to the URL and mention full `HTTP` or `FILE` path.
 
