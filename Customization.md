@@ -133,14 +133,15 @@ There are different parts of `data.json` file.
   
 ```
 
-- **Sponsors**: Sponsor(s) Name, Image and Navigation Link (http) can be provided. This section is **optional**
+- **Sponsors**: Sponsor(s) Name, Image and Navigation Link (http) can be provided. This section is **optional** Category of Sponsor can also be defined in format "category#|categoryName" so you can have `0|Global`, `1|Platinum`, `2|Silver` etc
 
 ```
   "Sponsors": [
     {
       "Name": "Microsoft",
       "Image": "http://globalazurebootcampsg.azurewebsites.net/assets/img/sponsors/msft.png",
-      "Link": "http://www.microsoft.com"
+      "Link": "http://www.microsoft.com",
+      "Category" : "1|Global"
     }
   ]
 ```
