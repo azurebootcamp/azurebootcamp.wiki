@@ -1,6 +1,6 @@
 # Introduction
 
-**Please note**: The repository where below changes have to done is: https://github.com/punitganshani/azurebootcamp-data. 
+**Please note**: The repository where below changes have to done is: https://github.com/punitganshani/azurebootcamp-data. Use only **UTF-8** format for all configuration data 
 
 The [sample configuration](https://github.com/punitganshani/azurebootcamp-data/blob/master/2016/locations/demo/data.json) is available for [Demo](http://demo-azurebootcamp.azurewebsites.net/) website 
 
